@@ -1,0 +1,2 @@
+# Run pipeline daily at 06:05 local time
+5 6 * * * /bin/bash /absolute/path/to/your/repo/scripts/run_pipeline.sh >> /absolute/path/to/your/repo/data/forecasts/cron.log 2>&1

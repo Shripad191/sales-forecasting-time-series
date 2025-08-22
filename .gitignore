@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data & Artifacts
+/data/processed/*
+/data/forecasts/*
+*.png
+
+# CmdStan (used by prophet)
+~/.cmdstan/
+.cmdstanpy/
